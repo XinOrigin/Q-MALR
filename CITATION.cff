@@ -1,11 +1,16 @@
 cff-version: 1.2.0
 message: "If you reference Q-MALR, please cite the Zenodo preprint."
 title: "From Non-Amplifying 4-Bit Plateaus to Sub-4-Bit Cliffs: Quantization, Cross-Lingual Tool Mismatch, and Contract-Scoped Adaptation"
+version: "2.0.0"
 authors:
   - family-names: "He"
     given-names: "Xinyuan"
     affiliation: "Guangdong University of Finance"
     email: "251735126@m.gduf.edu.cn"
-doi: "10.5281/zenodo.24839701"
+doi: "10.5281/zenodo.24874159"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24839701"
+    description: "Zenodo Concept DOI (resolves to latest version)"
 url: "https://doi.org/10.5281/zenodo.24839701"
 date-released: "2026-12-05"
